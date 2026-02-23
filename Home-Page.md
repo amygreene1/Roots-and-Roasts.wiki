@@ -1,5 +1,8 @@
 Welcome to the Roots-and-Roasts wiki!
 
+<img width="1654" height="1632" alt="image" src="https://github.com/user-attachments/assets/671b5300-1fca-48a4-b3ed-c24169e76686" />
+
+
 🌱About Roots and Roasts
 
 Roots and Roasts is a sustainable coffee shop dedicated to serving ethically sourced and organic coffee. We believe that coffee should not harm the planet or the people who grow it. Our café is a local family owned Irish business that provides a warm, welcoming space for our local community, where customers can enjoy high quality beverages while supporting environmentally responsible practices. 

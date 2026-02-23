@@ -1,6 +1,6 @@
 Welcome to the Roots-and-Roasts wiki!
 
-<img width="50" height="55" alt="image" src="https://github.com/user-attachments/assets/671b5300-1fca-48a4-b3ed-c24169e76686" />
+<img width="250" height="255" alt="image" src="https://github.com/user-attachments/assets/671b5300-1fca-48a4-b3ed-c24169e76686" />
 
 
 🌱About Roots and Roasts

@@ -1,6 +1,6 @@
 ## Visit Roots and Roasts
 
-****📍Location ****
+📍**Location** 
                         
 Roots and Roasts Café
 

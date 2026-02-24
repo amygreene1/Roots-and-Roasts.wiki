@@ -1,6 +1,6 @@
-# Visit Roots and Roasts
+## Visit Roots and Roasts
 
-**📍Location **
+****📍Location ****
                         
 Roots and Roasts Café
 
@@ -18,7 +18,6 @@ Dublin 2
 
 **🕰️Opening Hours**
 
-**Day** **Opening Hours**
 
 Monday-Friday    7:30am-5:30pm
 

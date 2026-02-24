@@ -2,7 +2,7 @@
 
 📍**Location** 
                         
-Roots and Roasts Café![alt](url)
+Roots and Roasts Café
 
 12 Market Lane
 

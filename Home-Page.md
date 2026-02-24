@@ -16,5 +16,6 @@ At Roots and Roasts, sustainability is at the heart of everything we do. We use 
 
 Fair trade coffee is sourced from farmer who are paid set prices for their crops. The fair trade system ensure that farmers work in safe conditions, receive a fair wage, and use environmentally sustainable farming practices. By purchasing fair trade coffee, it helps to support your local farmers, reduce poverty in developing countries, and promote ethical trading practices. 
 
-👉**Find out More Information **
+👉**Find out More Information**
+
 https://www.fairtrade.ie/farmers-and-workers/coffee/ 

@@ -1,4 +1,4 @@
-**## Welcome to the Roots-and-Roasts wiki!**
+## **Welcome to the Roots-and-Roasts wiki!**
 
 <img width="550" height="255" alt="image" src="https://github.com/user-attachments/assets/671b5300-1fca-48a4-b3ed-c24169e76686" />
 

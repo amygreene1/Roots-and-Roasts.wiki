@@ -1,6 +1,6 @@
-Visit Roots and Roasts
+# Visit Roots and Roasts
 
-📍Location 
+**📍Location **
                         
 Roots and Roasts Café
 
@@ -9,22 +9,22 @@ Roots and Roasts Café
 Dublin 2
 
 
-Contact Details:
+**Contact Details:**
 
 📞(01) 472 9843
 
 📧hello@rootsandroasts.ie
 
 
-🕰️Opening Hours
+**🕰️Opening Hours**
 
 **Day** **Opening Hours**
 
-Mon-Fri    7:30am-5:30pm
+Monday-Friday    7:30am-5:30pm
 
-Sat        8:00am-6:00pm
+Saturday         8:00am-6:00pm
 
-Sun        9:00am-4:00pm
+Sunday           9:00am-4:00pm
 
 
-For private bookings, catering enquiries, or sustainability partnerships, please contact us via email.
+_For private bookings, catering enquiries, or sustainability partnerships, please contact us via email._

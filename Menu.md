@@ -1,6 +1,7 @@
 ## Menu
 
-**SUSTAINABILITY **🌿
+**SUSTAINABILITY**🌿
+
 _Bring your own cup – 30c discount_ ♻️
 _We use compostable cups & encourage reusable options_ 🌱
 
@@ -88,7 +89,7 @@ Wheatgrass Shot – €2.50
 
 🥥 **ORGANIC PROTEIN BALLS**
 
-€2.80 each—- 2 for €5.00
+_€2.80 each—- 2 for €5.00_
 
 🌰 Peanut Butter Power
 

@@ -1,6 +1,6 @@
 ## Menu
 
-🌿### SUSTAINABILITY🌿
+🌿###SUSTAINABILITY🌿
 
 
 _Bring your own cup – 30c discount_ ♻️

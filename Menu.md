@@ -8,6 +8,7 @@ _All baked goods are made in-house using fresh, organic and sustainably sourced 
 
 
 ☕ **Coffee**
+
 Espresso – €2.80
 
 Double Espresso – €3.20
@@ -28,6 +29,7 @@ Iced Coffee – €3.90
 
 
 🥛 **Milk Options**
+
 Whole Milk
 
 Skim Milk 
@@ -40,6 +42,7 @@ Soy Milk
 
 
 🍵 **Tea**
+
 Irish Breakfast Tea – €2.80
 
 Green Tea – €2.80
@@ -48,12 +51,14 @@ Peppermint Tea – €2.80
 
 
 🍊 **ORGANIC FRESH JUICES**
+
 Small (350ml) – €4.00
 
 Large (500ml) – €4.50
 
 
 🥕 **Classic Blends**
+
 Morning Glow-  Orange • Carrot • Ginger
 
 Green Clean-Apple • Spinach • Cucumber • Lemon
@@ -64,6 +69,7 @@ Citrus Boost- Orange • Grapefruit • Lemon
 
 
 🍓 **Fruit Juices**
+
 Berry Burst- Strawberry • Blueberry • Apple
 
 Tropical Fresh- Pineapple • Mango • Orange
@@ -72,6 +78,7 @@ Apple Press- Fresh pressed Irish apples
 
 
 🌿 **Wellness Shots** 
+
 Ginger Shot – €2.50
 
 Turmeric Shot – €2.50
@@ -80,6 +87,7 @@ Wheatgrass Shot – €2.50
 
 
 🥥 **ORGANIC PROTEIN BALLS**
+
 €2.80 each—- 2 for €5.00
 
 🌰 Peanut Butter Power
@@ -91,6 +99,7 @@ Raw cacao • Almond butter • Dates • Coconut flakes • Vanilla • Plant p
 
 
 🥐 **PASTRIES**
+
 Butter Croissant – €3.50
 
 Pain au Chocolat – €3.50
@@ -101,6 +110,7 @@ Cinnamon Swirl – €3.50
 
 
 🍰 **CAKES & TREATS**
+
 Carrot Cake – €4.00
 
 Lemon Drizzle Slice – €4.00

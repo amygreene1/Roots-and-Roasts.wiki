@@ -62,22 +62,22 @@ Large (500ml) – €4.50
 
 🥕 **Classic Blends**
 
-Morning Glow-  Orange • Carrot • Ginger
+Morning Glow - Orange • Carrot • Ginger
 
-Green Clean-Apple • Spinach • Cucumber • Lemon
+Green Clean - Apple • Spinach • Cucumber • Lemon
 
-Sweet Beet- Beetroot • Apple • Carrot • Lemon
+Sweet Beet - Beetroot • Apple • Carrot • Lemon
 
-Citrus Boost- Orange • Grapefruit • Lemon
+Citrus Boost - Orange • Grapefruit • Lemon
 
 
 🍓 **Fruit Juices**
 
-Berry Burst- Strawberry • Blueberry • Apple
+Berry Burst - Strawberry • Blueberry • Apple
 
-Tropical Fresh- Pineapple • Mango • Orange
+Tropical Fresh - Pineapple • Mango • Orange
 
-Apple Press- Fresh pressed Irish apples
+Apple Press - Fresh pressed Irish apples
 
 
 🌿 **Wellness Shots** 
@@ -98,6 +98,7 @@ _€2.80 each - 2 for €5.00_
 Peanut butter • Organic oats • Chia seeds • Irish honey • Dark chocolate chips • Plant protein
 
 🍫 Cacao Coconut Boost
+
 Raw cacao • Almond butter • Dates • Coconut flakes • Vanilla • Plant protein
 
 

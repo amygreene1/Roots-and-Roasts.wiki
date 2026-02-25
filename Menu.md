@@ -4,6 +4,7 @@
 
 
 _Bring your own cup – 30c discount_ ♻️
+
 _We use compostable cups & encourage reusable options_ 🌱
 
 _All baked goods are made in-house using fresh, organic and sustainably sourced ingredients_

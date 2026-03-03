@@ -65,9 +65,7 @@ for our community, where customers can enjoy high-quality beverages while suppor
 
 <h2>♻️ Our Sustainability Commitment</h2>
 <p>
-Sustainability is at the heart of everything we do.
-We use biodegradable cups and straws, compost coffee grounds,
-and source beans from certified fair trade farms.
+At Roots and Roasts, sustainability is at the heart of everything we do. We use biodegradable cups and straws, compost coffee grounds, and source beans from certified fair trade farms. Our goal is to reduce waste, support farmers, and promote ethical business practices. We live by our motto; Recycle, Compost, Reuse!
 </p>
 
 <p>
@@ -76,8 +74,7 @@ Our motto: <strong>Recycle, Compost, Reuse!</strong>
 
 <h2>🌿 Learn More About Fair Trade Coffee</h2>
 <p>
-Fair trade coffee ensures farmers are paid fairly,
-work in safe conditions, and use sustainable farming practices.
+Fair trade coffee is sourced from farmer who are paid set prices for their crops. The fair trade system ensure that farmers work in safe conditions, receive a fair wage, and use environmentally sustainable farming practices. By purchasing fair trade coffee, it helps to support your local farmers, reduce poverty in developing countries, and promote ethical trading practices.
 </p>
 
 <p>

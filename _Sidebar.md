@@ -17,4 +17,4 @@
   <p><strong>– Emily K.</strong></p>
 </aside>
 
-![image](https://github.com/user-attachments/assets/4b2c8b66-a57f-4c1d-8cd1-fbfd6927953d)
+![image](https://github.com/user-attachments/assets/24f96074-8f34-4686-beca-5318b4b68cbb)

@@ -87,6 +87,7 @@ margin-top: 40px;
 12 Market Lane<br>
 Dublin 2
 </p>
+![image](https://github.com/user-attachments/assets/44dd4db8-0f89-496d-835c-d2eabb7607b2)
 
 <h2>📞 Contact Details</h2>
 <p>
@@ -117,7 +118,3 @@ please contact us via email.
 
 </body>
 </html>
-
-[text](url)
-
-![image](https://github.com/user-attachments/assets/c9193215-aa1b-4530-82e9-0c24b3eee8c4)

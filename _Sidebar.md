@@ -8,10 +8,10 @@
   <p><strong>– Daniel T.</strong></p>
 
   <p>“Finally, a café that truly cares about the planet. Compostable cups and ethically sourced coffee? Yes please!”</p>
-  <p><strong>– Aisha R.</strong></p>
+  <p><strong>– Alisha R.</strong></p>
 
   <p>“The organic matcha latte is incredible, and I appreciate their zero-waste commitment. Highly recommend!”</p>
-  <p><strong>– Jason L.</strong></p>
+  <p><strong>– Mark L.</strong></p>
 
   <p>“Warm, welcoming, and environmentally responsible. Earth & Espresso is setting the standard for sustainable cafés.”</p>
   <p><strong>– Emily K.</strong></p>

@@ -1,47 +1,6 @@
 [text](url)
 ![image](https://github.com/user-attachments/assets/b82995c9-7de8-4b2c-9d5b-c09a1252f130)
 Welcome to the Roots-and-Roasts wiki!
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Roots and Roasts | Home</title>
-<style>
-body {
-font-family: Arial, sans-serif;
-margin: 0;
-background-color: f4f8f4;
-}
-header {
-background-color: 2e5d34;
-color: white;
-padding: 20px;
-text-align: center;
-}
-nav {
-background-color: 3c7a44;
-padding: 10px;
-text-align: center;
-}
-nav a {
-color: white;
-text-decoration: none;
-margin: 0 15px;
-font-weight: bold;
-}
-section {
-padding: 40px;
-}
-footer {
-background-color: 2e5d34;
-color: white;
-text-align: center;
-padding: 15px;
-}
-</style>
-</head>
-
-<body>
 
 <header>
 <h1>Welcome to Roots and Roasts 🌱</h1>

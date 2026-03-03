@@ -68,9 +68,6 @@ for our community, where customers can enjoy high-quality beverages while suppor
 At Roots and Roasts, sustainability is at the heart of everything we do. We use biodegradable cups and straws, compost coffee grounds, and source beans from certified fair trade farms. Our goal is to reduce waste, support farmers, and promote ethical business practices. We live by our motto; Recycle, Compost, Reuse!
 </p>
 
-<p>
-Our motto: <strong>Recycle, Compost, Reuse!</strong>
-</p>
 
 <h2>🌿 Learn More About Fair Trade Coffee</h2>
 <p>

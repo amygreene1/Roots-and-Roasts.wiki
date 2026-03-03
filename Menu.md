@@ -31,7 +31,7 @@
 <section class="card">
 <h2>☕ Coffee</h2>
 <div class="menu-grid">
-<div class="menu-item"><span>Espresso</span><span> €2.80</span></div>
+<div class="menu-item"><span>Espresso</span><span>€2.80</span></div>
 <div class="menu-item"><span>Double Espresso</span><span>€3.20</span></div>
 <div class="menu-item"><span>Americano</span><span>€3.40</span></div>
 <div class="menu-item"><span>Flat White</span><span>€3.80</span></div>

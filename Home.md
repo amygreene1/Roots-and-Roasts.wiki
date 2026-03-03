@@ -1,4 +1,3 @@
-[text](url)
 ![image](https://github.com/user-attachments/assets/b82995c9-7de8-4b2c-9d5b-c09a1252f130)
 Welcome to the Roots-and-Roasts wiki!
 

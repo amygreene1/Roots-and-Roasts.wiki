@@ -16,3 +16,6 @@
   <p>“Warm, welcoming, and environmentally responsible. Earth & Espresso is setting the standard for sustainable cafés.”</p>
   <p><strong>– Emily K.</strong></p>
 </aside>
+
+![image](https://github.com/user-attachments/assets/4b2c8b66-a57f-4c1d-8cd1-fbfd6927953d)
+

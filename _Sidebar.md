@@ -1,7 +1,7 @@
 <aside>
   <h3>Customer Reviews</h3>
 
-  <p>“I love how Earth & Espresso combines amazing coffee with real sustainability. You can taste the quality of the organic beans!”</p>
+  <p>“I love how Roots and Roasts combines amazing coffee with real sustainability. You can taste the quality of the organic beans!”</p>
   <p><strong>– Sarah M.</strong></p>
 
   <p>“The atmosphere is so calming and natural. It’s my favourite place to study while enjoying a fair-trade latte.”</p>
@@ -10,10 +10,10 @@
   <p>“Finally, a café that truly cares about the planet. Compostable cups and ethically sourced coffee? Yes please!”</p>
   <p><strong>– Alisha R.</strong></p>
 
-  <p>“The organic matcha latte is incredible, and I appreciate their zero-waste commitment. Highly recommend!”</p>
+  <p>“The organic fresh juice is incredible, and I appreciate their zero-waste commitment. Highly recommend!”</p>
   <p><strong>– Mark L.</strong></p>
 
-  <p>“Warm, welcoming, and environmentally responsible. Earth & Espresso is setting the standard for sustainable cafés.”</p>
+  <p>“Warm, welcoming, and environmentally responsible. Roots and Roasts is setting the standard for sustainable cafés.”</p>
   <p><strong>– Emily K.</strong></p>
 </aside>
 

@@ -5,16 +5,16 @@
   <p><strong>– Sarah M.</strong></p>
 
   <p>“The atmosphere is so calming and natural. It’s my favourite place to study while enjoying a fair-trade latte.”</p>
-  <p><strong>– Daniel T.</strong></p>
+  <p><strong>– Conor T.</strong></p>
 
   <p>“Finally, a café that truly cares about the planet. Compostable cups and ethically sourced coffee? Yes please!”</p>
-  <p><strong>– Alisha R.</strong></p>
+  <p><strong>– Molly R.</strong></p>
 
   <p>“The organic fresh juice is incredible, and I appreciate their zero-waste commitment. Highly recommend!”</p>
   <p><strong>– Mark L.</strong></p>
 
   <p>“Warm, welcoming, and environmentally responsible. Roots and Roasts is setting the standard for sustainable cafés.”</p>
-  <p><strong>– Emily K.</strong></p>
+  <p><strong>– Emma K.</strong></p>
 </aside>
 
 ![image](https://github.com/user-attachments/assets/24f96074-8f34-4686-beca-5318b4b68cbb)
